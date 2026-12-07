@@ -5,9 +5,9 @@ COMMIT := $(shell git rev-parse --short HEAD 2>/dev/null || echo "unknown")
 DATE := $(shell date -u +"%Y-%m-%dT%H:%M:%SZ")
 
 LDFLAGS := -ldflags "\
-	-X 'github.com/lexpaval/mesh-central-client-go/cmd.Version=$(VERSION)' \
-	-X 'github.com/lexpaval/mesh-central-client-go/cmd.GitCommit=$(COMMIT)' \
-	-X 'github.com/lexpaval/mesh-central-client-go/cmd.BuildDate=$(DATE)'"
+	-X 'github.com/smartekIT/mesh-central-client-go/cmd.Version=$(VERSION)' \
+	-X 'github.com/smartekIT/mesh-central-client-go/cmd.GitCommit=$(COMMIT)' \
+	-X 'github.com/smartekIT/mesh-central-client-go/cmd.BuildDate=$(DATE)'"
 
 build:
 	go build $(LDFLAGS) -o mcc .
@@ -32,7 +32,7 @@ GUI_LDFLAGS := -ldflags "-s -w -X main.version=$(VERSION) -X main.commit=$(COMMI
 # Linux installs QT_VERSION; MSYS2 and MacPorts only serve their newest Qt,
 # so the Windows and macOS builds stop when that isn't QT_VERSION.
 # Old images: podman images mcc-gui-build, podman rmi.
-QT_VERSION := 6.12.0
+QT_VERSION := 6.12.1
 IMAGE_REV :=
 LINUX_IMAGE := linux-qt$(QT_VERSION)$(IMAGE_REV)
 WINDOWS_IMAGE := windows-qt$(QT_VERSION)$(IMAGE_REV)
