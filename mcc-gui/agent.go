@@ -12,7 +12,7 @@ import (
 	"github.com/mappu/miqt/qt6/mainthread"
 	"rsc.io/qr"
 
-	"github.com/lexpaval/mesh-central-client-go/internal/meshcentral"
+	"github.com/smartekIT/mesh-central-client-go/internal/meshcentral"
 )
 
 // The Add agent dialog: what adds a device to a group, as the web UI's Add
