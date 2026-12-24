@@ -25,7 +25,7 @@ ARG QT_VERSION
 COPY msys-pc.sh /
 RUN sh /msys-pc.sh /msys/clang64 && sh /msys-pc.sh /msys/clangarm64 && \
     for e in clang64 clangarm64; do \
-        v=$(PKG_CONFIG_PATH="/msys/$e/qt6-static/lib/pkgconfig:/msys/$e/lib/pkgconfig" pkg-config --modversion Qt6Widgets) && echo "$e: Qt $v" && \
+        v=$(PKG_CONFIG_PATH="/msys/$e/qt6-static/lib/pkgconfig:/msys/$e/lib/pkgconfig" pkg-config --modversion Qt6Widgets) && echo "$e: Qt $v" && \ 
         [ "$v" = "$QT_VERSION" ] || { echo "MSYS2 has Qt $v, not QT_VERSION $QT_VERSION" >&2; exit 1; }; \
     done
 
