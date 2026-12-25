@@ -18,7 +18,7 @@ import (
 
 	"github.com/gorilla/websocket"
 
-	"github.com/lexpaval/mesh-central-client-go/internal/progress"
+	"github.com/smartekIT/mesh-central-client-go/internal/progress"
 )
 
 // Route forwards a local TCP or UDP port to a port on a node, or on a host
