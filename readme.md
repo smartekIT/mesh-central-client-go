@@ -38,7 +38,7 @@ The app and the CLI do the same things, except where noted, and share profiles a
 
 ## Install
 
-Download the package for your system from [Releases](https://github.com/MeshCentral-org/MeshCentral-Client/releases). Each one includes the app and the `mcc` CLI, which is also available on its own.
+Download the package for your system from [Releases](https://github.com/smartekIT/mesh-central-client-go/releases). Each one includes the app and the `mcc` CLI, which is also available on its own.
 
 - **Linux:** `.AppImage` for amd64 and arm64, needs glibc 2.39+ (Ubuntu 24.04, Debian 13 or newer). `chmod +x` and run. Updates through Gear Lever or AppImageUpdate.
 - **Windows:** `.msi` for amd64 and arm64, no admin rights needed. A portable `.zip` is also available.

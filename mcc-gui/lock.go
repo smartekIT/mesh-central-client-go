@@ -5,7 +5,7 @@ import (
 
 	qt "github.com/mappu/miqt/qt6"
 
-	"github.com/lexpaval/mesh-central-client-go/internal/config"
+	"github.com/smartekIT/mesh-central-client-go/internal/config"
 )
 
 // The optional app password, see internal/config/lock.go. The app asks for it
