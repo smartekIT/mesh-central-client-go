@@ -242,7 +242,7 @@ func (c bundledCLI) action() string {
 		}
 	}
 	// Go's build info names the module, without running the file.
-	if bi, err := buildinfo.ReadFile(c.dest); err == nil && bi.Main.Path == "github.com/lexpaval/mesh-central-client-go" {
+	if bi, err := buildinfo.ReadFile(c.dest); err == nil && bi.Main.Path == "github.com/smartekIT/mesh-central-client-go" {
 		return "Update"
 	}
 	return "Install"
